@@ -4,4 +4,4 @@
 
 網站：https://maskywg.github.io/faroe-culture-history/
 
-本頁圖像為原創幾何插畫；文字來源見網頁末。直接以靜態 HTML 部署。
+本頁使用法羅實景攝影，照片來源與個別授權見 PHOTO-CREDITS.md 及網頁末。文化歷史文字來源見網頁末。直接以靜態 HTML 部署。
