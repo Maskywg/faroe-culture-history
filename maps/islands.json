@@ -1,0 +1,182 @@
+[
+  {
+    "n": 1,
+    "name": "Streymoy",
+    "region": "central",
+    "regionTitle": "中部｜Streymoy 與周邊島嶼",
+    "color": "#3f705c",
+    "lon": -6.97923,
+    "lat": 62.11685,
+    "note": "法羅最大島，位於島群中部；托爾斯港坐落在東南岸，Saksun 則在北部。"
+  },
+  {
+    "n": 2,
+    "name": "Nólsoy",
+    "region": "central",
+    "regionTitle": "中部｜Streymoy 與周邊島嶼",
+    "color": "#3f705c",
+    "lon": -6.64782,
+    "lat": 61.98064,
+    "note": "位於托爾斯港東側、隔海相望的狹長島嶼。"
+  },
+  {
+    "n": 3,
+    "name": "Hestur",
+    "region": "central",
+    "regionTitle": "中部｜Streymoy 與周邊島嶼",
+    "color": "#3f705c",
+    "lon": -6.895,
+    "lat": 61.9544,
+    "note": "位於 Streymoy 西南方，與 Koltur 相鄰；島形狹長。"
+  },
+  {
+    "n": 4,
+    "name": "Koltur",
+    "region": "central",
+    "regionTitle": "中部｜Streymoy 與周邊島嶼",
+    "color": "#3f705c",
+    "lon": -6.98145,
+    "lat": 61.99105,
+    "note": "位於 Hestur 的西北側、Streymoy 西南方，是小型山島。"
+  },
+  {
+    "n": 5,
+    "name": "Eysturoy",
+    "region": "east",
+    "regionTitle": "中東部｜Eysturoy",
+    "color": "#b28048",
+    "lon": -6.87751,
+    "lat": 62.21579,
+    "note": "位於 Streymoy 東側的第二大島，北部有群島最高峰。"
+  },
+  {
+    "n": 6,
+    "name": "Kalsoy",
+    "region": "north",
+    "regionTitle": "東北部｜北部六島",
+    "color": "#597995",
+    "lon": -6.76003,
+    "lat": 62.31326,
+    "note": "北部六島中最西的一座，位於 Eysturoy 東北側；Kallur 燈塔與 Mikladalur 海豹女雕像都在此島。"
+  },
+  {
+    "n": 7,
+    "name": "Kunoy",
+    "region": "north",
+    "regionTitle": "東北部｜北部六島",
+    "color": "#597995",
+    "lon": -6.64504,
+    "lat": 62.30357,
+    "note": "在 Kalsoy 東側、Borðoy 西側，是北部島群中的狹長山島。"
+  },
+  {
+    "n": 8,
+    "name": "Borðoy",
+    "region": "north",
+    "regionTitle": "東北部｜北部六島",
+    "color": "#597995",
+    "lon": -6.53038,
+    "lat": 62.266,
+    "note": "北部六島中的主要聚落核心；克拉克斯維克位於島的南部。"
+  },
+  {
+    "n": 9,
+    "name": "Viðoy",
+    "region": "north",
+    "regionTitle": "東北部｜北部六島",
+    "color": "#597995",
+    "lon": -6.51146,
+    "lat": 62.32714,
+    "note": "位於 Borðoy 東北側；Viðareiði 村位於島的北部。"
+  },
+  {
+    "n": 10,
+    "name": "Svínoy",
+    "region": "north",
+    "regionTitle": "東北部｜北部六島",
+    "color": "#597995",
+    "lon": -6.35208,
+    "lat": 62.26758,
+    "note": "位於 Borðoy 與 Viðoy 以東、Fugloy 以南。"
+  },
+  {
+    "n": 11,
+    "name": "Fugloy",
+    "region": "north",
+    "regionTitle": "東北部｜北部六島",
+    "color": "#597995",
+    "lon": -6.30478,
+    "lat": 62.33686,
+    "note": "位於島群東北角，是北部六島中最偏東的一座。"
+  },
+  {
+    "n": 12,
+    "name": "Vágar",
+    "region": "west",
+    "regionTitle": "西部｜Vágar 與 Mykines",
+    "color": "#9a6555",
+    "lon": -7.26002,
+    "lat": 62.09458,
+    "note": "位於 Streymoy 西側；瓦格機場、海上懸湖與 Gásadalur 村都在島上。"
+  },
+  {
+    "n": 13,
+    "name": "Mykines",
+    "region": "west",
+    "regionTitle": "西部｜Vágar 與 Mykines",
+    "color": "#9a6555",
+    "lon": -7.60423,
+    "lat": 62.10343,
+    "note": "位於 Vágar 以西，是 18 座主要島嶼中最西的一座。"
+  },
+  {
+    "n": 14,
+    "name": "Sandoy",
+    "region": "sand",
+    "regionTitle": "中南部｜Sandoy、Skúvoy 與 Stóra Dímun",
+    "color": "#8a8451",
+    "lon": -6.77899,
+    "lat": 61.85442,
+    "note": "位於 Streymoy 南側；Sandur 村與沙地景觀是島上的代表。"
+  },
+  {
+    "n": 15,
+    "name": "Skúvoy",
+    "region": "sand",
+    "regionTitle": "中南部｜Sandoy、Skúvoy 與 Stóra Dímun",
+    "color": "#8a8451",
+    "lon": -6.82568,
+    "lat": 61.76818,
+    "note": "位於 Sandoy 西南側的較小島嶼。"
+  },
+  {
+    "n": 16,
+    "name": "Stóra Dímun",
+    "region": "sand",
+    "regionTitle": "中南部｜Sandoy、Skúvoy 與 Stóra Dímun",
+    "color": "#8a8451",
+    "lon": -6.75563,
+    "lat": 61.69224,
+    "note": "位於 Skúvoy 東南方、Lítla Dímun 以北，是中南部的小型島嶼。"
+  },
+  {
+    "n": 17,
+    "name": "Suðuroy",
+    "region": "south",
+    "regionTitle": "南部｜Suðuroy 與 Lítla Dímun",
+    "color": "#8c6b8f",
+    "lon": -6.83041,
+    "lat": 61.51787,
+    "note": "位於法羅群島南端，與中部島群隔著較開闊的海域。"
+  },
+  {
+    "n": 18,
+    "name": "Lítla Dímun",
+    "region": "south",
+    "regionTitle": "南部｜Suðuroy 與 Lítla Dímun",
+    "color": "#8c6b8f",
+    "lon": -6.70745,
+    "lat": 61.63148,
+    "note": "位於 Suðuroy 東北方、Stóra Dímun 以南；是 18 座主要島嶼中面積最小的一座。"
+  }
+]
